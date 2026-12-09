@@ -1,0 +1,9 @@
+Main - is the front door.
+Void - means that the block does not give anything back.
+semi-colon -> ends your instruction
+
+EXERCISE:
+ Change the greeting to your own message. 
+ Add a third print line with your town. Run it again. 
+ Then remove one semicolon on purpose and read what Dart says.(type the 
+ output in the chat).
