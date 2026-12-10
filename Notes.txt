@@ -7,3 +7,60 @@ EXERCISE:
  Add a third print line with your town. Run it again. 
  Then remove one semicolon on purpose and read what Dart says.(type the 
  output in the chat).
+
+
+GIT COMMANDS
+1. git init
+2. git add .
+3. git commit -m "write the message"
+4. You need to create the repository
+
+
+CREATING A REPO & PUSHING CODE FOR THE FIRST TIME
+
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Lw-wells/ILO-x-PLP-DART-CLASS.git
+git push -u origin main
+
+
+TO PUSH CODE TO AN ALREADY EXISTING repository
+
+git remote add origin https://github.com/Lw-wells/ILO-x-PLP-DART-CLASS.git
+git branch -M main
+git push -u origin main
+
+
+
+
+MARK - 90% (Pull up socks) --> A
+
+ORESTE - 100% (This is Excellent!) --> A
+
+QUESTIONS?
+Do those comments affect the marks they got? 
+YES? / NO?
+
+
+1. Var -(when values change) - use this if you don't want to explicilty write the data type 
+(This feature is called type inference)
+
+2. Const (for constant values) - is fixed at compile time. 
+
+3. Final - (only assign once during runtime) - use when a value must never change
+
+Computer's language --> BINARY (zeros(0s) and Ones (1s)).
+2 is 10
+1 + 1 = 2
+1 + 1 = 10
+
+
+OPERATORS
+
+1. Mathematical -> +, -, *, /
+
+2. Logical -> AND, OR
+
+3. Comparison -> >, < , ==, >=, <=, =!
